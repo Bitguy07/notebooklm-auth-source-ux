@@ -1,0 +1,45 @@
+<svg viewBox="0 0 800 490" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="490" fill="#F7F7F8"/>
+
+  <text x="400" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1A1A1A">Proposed: a distinct "Authentication required" state</text>
+  <text x="400" y="56" text-anchor="middle" font-size="13" fill="#5F6368">Shown instead of silently importing the sign-in page (replaces the Method B outcome)</text>
+
+  <!-- dialog card -->
+  <rect x="150" y="80" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#D8D8DC" stroke-width="1.5"/>
+
+  <!-- icon -->
+  <circle cx="190" cy="118" r="15" fill="#F9AB00"/>
+  <text x="190" y="123" text-anchor="middle" font-size="14" font-weight="700" fill="#1A1A1A">!</text>
+
+  <text x="218" y="124" font-size="17" font-weight="700" fill="#1A1A1A">Authentication required</text>
+
+  <line x1="175" y1="148" x2="625" y2="148" stroke="#EEEEEE" stroke-width="1"/>
+
+  <text x="175" y="176" font-size="13" fill="#3C4043">NotebookLM could not access this page</text>
+  <text x="175" y="196" font-size="13" fill="#3C4043">because it requires you to sign in:</text>
+
+  <rect x="175" y="212" width="450" height="32" rx="4" fill="#F1F3F4"/>
+  <text x="185" y="232" font-family="Menlo, Consolas, monospace" font-size="11" fill="#5F6368">skills.google/paths/11/course_templates/50/labs/619752</text>
+
+  <line x1="175" y1="258" x2="625" y2="258" stroke="#EEEEEE" stroke-width="1"/>
+  <text x="175" y="278" font-size="12.5" font-weight="600" fill="#1A1A1A">What would you like to do?</text>
+
+  <!-- button row 1 -->
+  <rect x="175" y="292" width="215" height="42" rx="6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="282.5" y="318" text-anchor="middle" font-size="12.5" fill="#1A1A1A">Upload PDF instead</text>
+
+  <rect x="410" y="292" width="215" height="42" rx="6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="517.5" y="318" text-anchor="middle" font-size="12.5" fill="#1A1A1A">Paste page content</text>
+
+  <!-- button row 2 -->
+  <rect x="175" y="346" width="215" height="42" rx="6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="282.5" y="372" text-anchor="middle" font-size="12.5" fill="#1A1A1A">Retry</text>
+
+  <rect x="410" y="346" width="215" height="42" rx="6" fill="#FBFBFB" stroke="#B0B0B5" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="517.5" y="372" text-anchor="middle" font-size="11.5" fill="#9A9A9E">Connect account — coming soon</text>
+
+  <text x="175" y="412" font-size="10.5" font-style="italic" fill="#5F6368">This source was not added. No content was imported.</text>
+
+  <text x="400" y="466" text-anchor="middle" font-size="11" fill="#9A9A9E">A new third state — distinct from the existing red error and from a normal successful import.</text>
+  <text x="400" y="482" text-anchor="middle" font-size="11" fill="#9A9A9E">See docs/02-feature-proposal.md for the full state model and microcopy rationale.</text>
+</svg>
